@@ -1,0 +1,10 @@
+{
+  "name": "chainmail",
+  "description": "Chainmail reference guide covering weave selection, aspect ratio math, ring suppliers, scale maille, and chainmail bra/halter top construction.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Shad Gunderson",
+    "url": "https://github.com/sh4dgun"
+  },
+  "keywords": ["chainmail", "chain maille", "jump rings", "scale maille", "maille", "jewelry", "weaving", "bra", "halter"]
+}

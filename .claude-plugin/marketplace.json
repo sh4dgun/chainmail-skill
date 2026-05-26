@@ -1,0 +1,17 @@
+{
+  "name": "chainmail-skill",
+  "owner": {
+    "name": "Shad Gunderson",
+    "url": "https://github.com/sh4dgun"
+  },
+  "metadata": {
+    "description": "Chainmail reference skill for Claude Code — weaves, AR math, ring suppliers, scale maille, and bra/halter top construction."
+  },
+  "plugins": [
+    {
+      "name": "chainmail",
+      "description": "Chainmail reference guide covering weave selection, aspect ratio math, ring suppliers, scale maille, and chainmail bra/halter top construction.",
+      "source": "./chainmail"
+    }
+  ]
+}
